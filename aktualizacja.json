@@ -1,16 +1,15 @@
 {
- "version": "1.1.5",
+ "version": "1.1.6",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.5.exe",
- "sha256": "927e92f6c1aaeafdf8ee6d31497af50ef04c533c5784e0050fc8dcc4abb1deee",
- "size": 3390612,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.6.exe",
+ "sha256": "76725c8e7b9a365f010498f9a44f9ef2e57efe844bc7341bc7d82922196ad313",
+ "size": 3422001,
  "date": "2026-12-15",
  "notes": [
-  "Przybudówki (kotłownia, wiata, dobudówka) liczone jako osobny segment: ściany zewnętrzna i boczne, dach jednospadowy, otwory (bramy, drzwi), wycięcie w ścianie hali i obróbka styku dachu ze ścianą hali (nr 23). Widoczne w 2D, 3D, rzucie, wydruku i zestawieniu.",
-  "Program zawsze pyta o przybudówkę („Pytania do odczytu”) – bez domyślnej odpowiedzi; do czasu wyboru rozkrój obejmuje tylko halę główną i widać ostrzeżenie ⚠.",
-  "Z folderu projektu wybierany jest najnowszy model IFC – po dacie w nazwie pliku, potem po rewizji.",
-  "Podfoldery NIEAKTUALNE / ARCHIWUM / stare pomijane; rysunki z podfolderu przybudówki (np. KOTŁOWNIA) nie zmieniają wymiarów hali głównej.",
-  "Poprawiony odczyt bram i drzwi przy przybudówce – bez fałszywej bramy przy słupach przybudówki i bez otworów spoza obrysu ściany.",
-  "Dach jednospadowy na ścianie szczytowej B rysowany z wyższą stroną po właściwej stronie."
+  "Płyty MW (wełna mineralna): prawy przycisk myszy na płycie (menu przy kolorach) → „Typ płyty” – zmiana na MW z wyborem grubości (50–250 mm lub inna) i powrót do PIR.",
+  "W zestawieniu, wydruku i liście płyt płyty MW mają zawsze osobne pozycje – nigdy nie są łączone z PIR, nawet przy tej samej grubości i kolorze.",
+  "Przycisk „Sprawdź aktualizacje” na pasku bocznym, nad przyciskiem „Start”.",
+  "Mocniejszy AI boost – z Claude i z ChatGPT: najmocniejszy model konta, więcej arkuszy i powiększenia drobnych liczb, dokładne liczby z tekstu rysunku, druga kontrola każdej propozycji, ⚠ zamiast zgadywania (wyższy cokół zawsze tylko do sprawdzenia), pamięć wyników – te same rysunki bez ponownego zużycia limitu.",
+  "Poprawiony znikający napis „Start” na pasku bocznym."
  ]
 }
