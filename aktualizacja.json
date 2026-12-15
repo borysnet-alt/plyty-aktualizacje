@@ -1,12 +1,14 @@
 {
- "version": "1.1.7",
+ "version": "1.1.8",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.7.exe",
- "sha256": "242cf61fe494789fdbd4dcef510e1974ecd017e96ee5786cf869d820fc696985",
- "size": 3422675,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.8.exe",
+ "sha256": "c2caa2045e1b91b99f4b0ed4ec2981c0ce96fbdfca3404ec015888c07778adf8",
+ "size": 3428537,
  "date": "2026-12-15",
  "notes": [
-  "Płyty MW (wełna mineralna) tylko w grubościach 100–200 mm: w menu „Typ płyty” 100, 120, 150, 160, 180 i 200 mm; „Inna grubość…” przyjmuje wartości z tego zakresu i pokazuje komunikat przy innej liczbie. Projekty zapisane wcześniej z inną grubością otwierają się bez zmian, z ⚠ przy tej grubości.",
-  "Naprawione łączenie z ChatGPT (certyfikaty) – AI boost przez ChatGPT i instalacja Codex działają także tam, gdzie wcześniej pojawiał się błąd CERTIFICATE_VERIFY_FAILED."
+  "Naprawione logowanie przez ChatGPT (Codex): program sam otwiera w przeglądarce stronę logowania OpenAI (wcześniej na niektórych komputerach przeglądarka się nie otwierała, a link w oknie prowadził do niewłaściwego adresu).",
+  "Okno „Połącz AI” pokazuje adres logowania z przyciskami „Kopiuj link” i „Otwórz ponownie”.",
+  "Gdy przeglądarka na tym komputerze nie działa – „Zaloguj kodem”: otwierasz stronę auth.openai.com/codex/device (także na telefonie) i wpisujesz kod pokazany w programie.",
+  "Przy nieudanym logowaniu program mówi, co poszło nie tak (np. zajęty port logowania, minął czas)."
  ]
 }
