@@ -1,15 +1,12 @@
 {
- "version": "1.1.6",
+ "version": "1.1.7",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.6.exe",
- "sha256": "76725c8e7b9a365f010498f9a44f9ef2e57efe844bc7341bc7d82922196ad313",
- "size": 3422001,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.7.exe",
+ "sha256": "242cf61fe494789fdbd4dcef510e1974ecd017e96ee5786cf869d820fc696985",
+ "size": 3422675,
  "date": "2026-12-15",
  "notes": [
-  "Płyty MW (wełna mineralna): prawy przycisk myszy na płycie (menu przy kolorach) → „Typ płyty” – zmiana na MW z wyborem grubości (50–250 mm lub inna) i powrót do PIR.",
-  "W zestawieniu, wydruku i liście płyt płyty MW mają zawsze osobne pozycje – nigdy nie są łączone z PIR, nawet przy tej samej grubości i kolorze.",
-  "Przycisk „Sprawdź aktualizacje” na pasku bocznym, nad przyciskiem „Start”.",
-  "Mocniejszy AI boost – z Claude i z ChatGPT: najmocniejszy model konta, więcej arkuszy i powiększenia drobnych liczb, dokładne liczby z tekstu rysunku, druga kontrola każdej propozycji, ⚠ zamiast zgadywania (wyższy cokół zawsze tylko do sprawdzenia), pamięć wyników – te same rysunki bez ponownego zużycia limitu.",
-  "Poprawiony znikający napis „Start” na pasku bocznym."
+  "Płyty MW (wełna mineralna) tylko w grubościach 100–200 mm: w menu „Typ płyty” 100, 120, 150, 160, 180 i 200 mm; „Inna grubość…” przyjmuje wartości z tego zakresu i pokazuje komunikat przy innej liczbie. Projekty zapisane wcześniej z inną grubością otwierają się bez zmian, z ⚠ przy tej grubości.",
+  "Naprawione łączenie z ChatGPT (certyfikaty) – AI boost przez ChatGPT i instalacja Codex działają także tam, gdzie wcześniej pojawiał się błąd CERTIFICATE_VERIFY_FAILED."
  ]
 }
