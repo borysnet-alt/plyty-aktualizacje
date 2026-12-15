@@ -1,16 +1,16 @@
 {
- "version": "1.1.4",
+ "version": "1.1.5",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.4.exe",
- "sha256": "e4c6e495de6d7b64d10655d0a1f4a0ed398e6dcd6c1d523ccffd3f8820d10ba5",
- "size": 3373095,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.5.exe",
+ "sha256": "927e92f6c1aaeafdf8ee6d31497af50ef04c533c5784e0050fc8dcc4abb1deee",
+ "size": 3390612,
  "date": "2026-12-15",
  "notes": [
-  "Przycisk „Start” (oraz Plik → Nowa hala, Ctrl+N) zaczyna nową, pustą halę – bez wymiarów, plików i odczytów poprzedniej; ustawienia płyt zostają. Niezapisana hala: pytanie Zapisz / Nie zapisuj / Anuluj, a jej autozapis zostaje do przywrócenia. Ekran startowy z ostatnimi halami: Widok → Ekran startowy (Ctrl+Home).",
-  "Odczyt rysunków z AutoCAD / AutoCAD LT / Advance Steel także z arkuszy (układów) – wymiary ze skalą arkusza (np. 1:75), w mm lub cm; każdy arkusz z wymiarami to osobny rysunek.",
-  "Wymiary rozbite na linie i liczby (eksport z Advance Steel, Tekli) odczytywane z samych liczb, jak w PDF.",
-  "Rozpoznawanie rzutu, elewacji i przekroju także po nazwie arkusza.",
-  "ODA File Converter w tle bez okna także na Macu – nie zabiera fokusu.",
-  "Pliki „._…” (metadane Maca na dysku zewnętrznym) pomijane; konwersja DWG zawieszona na komunikacie przerywana po 90 s."
+  "Przybudówki (kotłownia, wiata, dobudówka) liczone jako osobny segment: ściany zewnętrzna i boczne, dach jednospadowy, otwory (bramy, drzwi), wycięcie w ścianie hali i obróbka styku dachu ze ścianą hali (nr 23). Widoczne w 2D, 3D, rzucie, wydruku i zestawieniu.",
+  "Program zawsze pyta o przybudówkę („Pytania do odczytu”) – bez domyślnej odpowiedzi; do czasu wyboru rozkrój obejmuje tylko halę główną i widać ostrzeżenie ⚠.",
+  "Z folderu projektu wybierany jest najnowszy model IFC – po dacie w nazwie pliku, potem po rewizji.",
+  "Podfoldery NIEAKTUALNE / ARCHIWUM / stare pomijane; rysunki z podfolderu przybudówki (np. KOTŁOWNIA) nie zmieniają wymiarów hali głównej.",
+  "Poprawiony odczyt bram i drzwi przy przybudówce – bez fałszywej bramy przy słupach przybudówki i bez otworów spoza obrysu ściany.",
+  "Dach jednospadowy na ścianie szczytowej B rysowany z wyższą stroną po właściwej stronie."
  ]
 }
