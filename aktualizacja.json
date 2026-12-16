@@ -1,12 +1,11 @@
 {
- "version": "1.1.9",
+ "version": "1.1.10",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.9.exe",
- "sha256": "79dfdb86e53a30c98911c5d53d6b037867178155e58dab41fd19341b823b8823",
- "size": 3429321,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.10.exe",
+ "sha256": "d0dde28e00c0a2ed8a44ef5f128df781b1f3be4b3d7b84931f5b017df2c123cb",
+ "size": 3430967,
  "date": "2026-12-16",
  "notes": [
-  "Ściany szczytowe (płyty poziome, liczone od dołu do góry): pierwsza płyta skrócona skosem dachu jest zamawiana w długości pełnej płyty z rzędu niżej (np. hala 329: 3850 zamiast 2883). Na rysunku nadal widać kształt docięcia, a różnica liczy się jako odpad.",
-  "Wyższe rzędy, w tym kawałki przy kalenicy, są liczone jak dotąd – według skosu."
+  "Naprawione zawieszanie się programu przy rysunku ściany / rzutu: dopasowanie widoku do okna mogło wpaść w pętlę (paski przewijania pojawiały się i znikały bez końca), a okno przestawało odpowiadać. Teraz dopasowanie nie zależy od pasków przewijania i ma zabezpieczenie przed powtarzaniem."
  ]
 }
