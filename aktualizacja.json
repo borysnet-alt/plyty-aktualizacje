@@ -1,11 +1,15 @@
 {
- "version": "1.1.10",
+ "version": "1.1.11",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.10.exe",
- "sha256": "d0dde28e00c0a2ed8a44ef5f128df781b1f3be4b3d7b84931f5b017df2c123cb",
- "size": 3430967,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.11.exe",
+ "sha256": "21a854c221e7a6154562b6c2977c8bc85c1b437495e0c32fa20c598319f7aecb",
+ "size": 3438602,
  "date": "2026-12-16",
  "notes": [
-  "Naprawione zawieszanie się programu przy rysunku ściany / rzutu: dopasowanie widoku do okna mogło wpaść w pętlę (paski przewijania pojawiały się i znikały bez końca), a okno przestawało odpowiadać. Teraz dopasowanie nie zależy od pasków przewijania i ma zabezpieczenie przed powtarzaniem."
+  "Krok „Płyta”: nowe pole „Min. długość płyty (zamówienie)” obok maksymalnej długości. Żadna zamawiana płyta nie jest krótsza niż minimum: krótkie kawałki program najpierw łączy w płyty zbiorcze (Z-…), a płyta zbiorcza krótsza niż minimum i płyta, której nie da się połączyć, są zamawiane w długości minimalnej – różnica idzie w odpad (w zestawieniu: „docięcie z min.”). 0 = bez minimum, stare projekty liczą się bez zmian.",
+  "Stabilniejsze nanoszenie poprawek: po zmianie ręcznej, kolorze lub typie płyty rysunek jest przerysowywany raz (wcześniej 2–3 razy), a seria szybkich zmian w panelu edycji daje jedno odświeżenie i jeden autozapis.",
+  "Przełączanie widoków: wybór ściany na liście nie „odskakuje” już z powrotem do ściany zaznaczonej płyty; widok 3D budowany jest dopiero po przejściu na zakładkę 3D i nie resetuje się po każdej poprawce.",
+  "Podgląd rysunku w kroku „Sprawdź wymiary” przygotowywany w tle – duży DWG nie zamraża już okna.",
+  "Czujnik zawieszeń zgłasza przerwę już po 2 s i zapisuje w dzienniku ostatnie akcje programu (łatwiejsze znalezienie przyczyny)."
  ]
 }
