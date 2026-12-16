@@ -1,15 +1,12 @@
 {
- "version": "1.1.11",
+ "version": "1.1.12",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.11.exe",
- "sha256": "21a854c221e7a6154562b6c2977c8bc85c1b437495e0c32fa20c598319f7aecb",
- "size": 3438602,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.12.exe",
+ "sha256": "1167e139ac8460ad428d214d41a64511b09d15b5c3a4e2c07369d50908811c7d",
+ "size": 3438931,
  "date": "2026-12-16",
  "notes": [
-  "Krok „Płyta”: nowe pole „Min. długość płyty (zamówienie)” obok maksymalnej długości. Żadna zamawiana płyta nie jest krótsza niż minimum: krótkie kawałki program najpierw łączy w płyty zbiorcze (Z-…), a płyta zbiorcza krótsza niż minimum i płyta, której nie da się połączyć, są zamawiane w długości minimalnej – różnica idzie w odpad (w zestawieniu: „docięcie z min.”). 0 = bez minimum, stare projekty liczą się bez zmian.",
-  "Stabilniejsze nanoszenie poprawek: po zmianie ręcznej, kolorze lub typie płyty rysunek jest przerysowywany raz (wcześniej 2–3 razy), a seria szybkich zmian w panelu edycji daje jedno odświeżenie i jeden autozapis.",
-  "Przełączanie widoków: wybór ściany na liście nie „odskakuje” już z powrotem do ściany zaznaczonej płyty; widok 3D budowany jest dopiero po przejściu na zakładkę 3D i nie resetuje się po każdej poprawce.",
-  "Podgląd rysunku w kroku „Sprawdź wymiary” przygotowywany w tle – duży DWG nie zamraża już okna.",
-  "Czujnik zawieszeń zgłasza przerwę już po 2 s i zapisuje w dzienniku ostatnie akcje programu (łatwiejsze znalezienie przyczyny)."
+  "Krok 3 „Rozkrój i zestawienie”: nowy przełącznik „1. płyta ze skosem” na pasku nad rysunkiem. Ściany szczytowe – pierwsza płyta skrócona skosem dachu może być zamawiana w długości pełnej płyty z rzędu niżej (jak od wersji 1.1.9, domyślnie; np. hala 329: 3850) albo skrócona o skos (jak wcześniej; np. 2883). Zmiana od razu przelicza rozkrój, a wybór zapisuje się w ustawieniach i w projekcie.",
+  "Wyższe rzędy, w tym kawałki przy kalenicy, zawsze według skosu. W PDF wybrana zasada jest w opisie reguł."
  ]
 }
