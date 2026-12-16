@@ -1,14 +1,12 @@
 {
- "version": "1.1.8",
+ "version": "1.1.9",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.8.exe",
- "sha256": "c2caa2045e1b91b99f4b0ed4ec2981c0ce96fbdfca3404ec015888c07778adf8",
- "size": 3428537,
- "date": "2026-12-15",
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.9.exe",
+ "sha256": "79dfdb86e53a30c98911c5d53d6b037867178155e58dab41fd19341b823b8823",
+ "size": 3429321,
+ "date": "2026-12-16",
  "notes": [
-  "Naprawione logowanie przez ChatGPT (Codex): program sam otwiera w przeglądarce stronę logowania OpenAI (wcześniej na niektórych komputerach przeglądarka się nie otwierała, a link w oknie prowadził do niewłaściwego adresu).",
-  "Okno „Połącz AI” pokazuje adres logowania z przyciskami „Kopiuj link” i „Otwórz ponownie”.",
-  "Gdy przeglądarka na tym komputerze nie działa – „Zaloguj kodem”: otwierasz stronę auth.openai.com/codex/device (także na telefonie) i wpisujesz kod pokazany w programie.",
-  "Przy nieudanym logowaniu program mówi, co poszło nie tak (np. zajęty port logowania, minął czas)."
+  "Ściany szczytowe (płyty poziome, liczone od dołu do góry): pierwsza płyta skrócona skosem dachu jest zamawiana w długości pełnej płyty z rzędu niżej (np. hala 329: 3850 zamiast 2883). Na rysunku nadal widać kształt docięcia, a różnica liczy się jako odpad.",
+  "Wyższe rzędy, w tym kawałki przy kalenicy, są liczone jak dotąd – według skosu."
  ]
 }
