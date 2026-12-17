@@ -1,14 +1,15 @@
 {
- "version": "1.1.15",
+ "version": "1.1.16",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.15.exe",
- "sha256": "e6cf67f0e45b7c644f952e62c582f75aaf7d56a53ea1d00ecc275015f5f01f04",
- "size": 3501719,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.16.exe",
+ "sha256": "33dfd2f0620798cab5a236241f7af4fd0c9505965f216ced5eab92061712fa3d",
+ "size": 3512522,
  "date": "2026-12-17",
  "notes": [
-  "PDF – rzut przyziemia bez nakładających się opisów (zestawienie „do druku” i pełne). Program sprawdza, czy opisy się mieszczą: gdy długości i ilości płyt w przęsłach ściany nie zmieszczą się bez nachodzenia (np. kilka kolorów, wąskie przęsła, hala wielonawowa), na rzucie zostaje krótkie oznaczenie miejsca (ściana/przęsło, np. A/3 – jak w wykazie miejsc), a pełne dane są w tabeli „płyty ścian w przęsłach” na następnej stronie (z osiami każdego przęsła).",
-  "Opisy otworów, nazwy ścian, kolory ścian oraz opisy kalenic i koszy szukają wolnego miejsca na rzucie (kolejny rząd dalej od ściany, inne miejsce na linii). Długie opisy otworów z rysunku trafiają do legendy pod rzutem z numerem (1), (2)…, przy otworze zostaje rodzaj i szerokość. Legenda kolorów łamie się na kilka wierszy zamiast zmniejszać czcionkę.",
-  "Ściana uskoku hali wielonawowej (np. A2) opisana poziomo, jak ściana, do której należy.",
-  "Rozkrój, zestawienie i rysunki ścian bez zmian."
+  "Rzut przyziemia w oknie programu bez nakładających się napisów (jak w PDF od 1.1.15): kółka osi i wymiary zostają na miejscu, pozostałe opisy szukają wolnego miejsca. Opis przęsła (długość i ilość płyt) program stawia na zewnątrz ściany, a gdy tam brakuje miejsca – od środka hali, w razie potrzeby nieco mniejszą czcionką; dopiero gdy nigdzie się nie mieści, zostaje oznaczenie miejsca (np. D/3), a długości i ilości pokazują się po najechaniu myszą. Przy otworach krótki opis (pełny w podpowiedzi), nazwy ścian, kalenice i kosze w wolnym miejscu.",
+  "Obróbki: zamawiane pełne sztuki. Przy limicie długości (np. 4 m) krótszy odcinek program sam uzupełnia do pełnej długości i pokazuje w skrócie, np. „7×4 m” zamiast „6 × 4 m + 3,5 m”. Krótkie odcinki (np. wokół otworów, reszty ciągów) docina się z pełnych sztuk – kilka z jednej; odpad podany w nawiasie, odcinki do docięcia w podpowiedzi. Zakład liczony jak dotąd.",
+  "Obróbki: nowe pole „Zapas [szt.]” obok zakładu – ile sztuk (pełnej długości) zamówić „na górkę” do każdej pozycji. Doliczane w zestawieniu i w PDF (kolumna „Zapas”), zapisywane w projekcie; stare projekty – 0.",
+  "Obróbki: okapniki nad drzwiami i nad bramami (dawne poz. 15 i 16) usunięte jako osobne pozycje – ich długości (drzwi S + 0,50 m, brama S + 1,00 m) są doliczone do okapnika dolnego (poz. 22), który idzie po całym obrysie hali, bez odejmowania bram. Także w widoku 3D obróbek.",
+  "Obróbki: obróbka zewnętrzna szczytowa 90° (poz. 9) liczona po całym obwodzie styku dachu ze ścianami – skosy szczytów (każdy spadek, każda nawa, także przy uskoku i przybudówce) oraz ściany podłużne po licach. Obróbka wewnętrzna szczytowa (poz. 10) – jak dotąd, tylko skosy szczytów."
  ]
 }
