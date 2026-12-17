@@ -1,16 +1,14 @@
 {
- "version": "1.1.14",
+ "version": "1.1.15",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.14.exe",
- "sha256": "35c092926631069f3aa228069f0d51466304d347bb9e92b13e5a51735d1a3e4e",
- "size": 3488892,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.15.exe",
+ "sha256": "e6cf67f0e45b7c644f952e62c582f75aaf7d56a53ea1d00ecc275015f5f01f04",
+ "size": 3501719,
  "date": "2026-12-17",
  "notes": [
-  "Hale wielonawowe z modelu IFC: program rozpoznaje nawy (np. 3 nawy po 22 m), dach dwuspadowy każdej nawy z kalenicą i koszami między nawami oraz krótszą nawę (uskok). Połacie oznaczone N1-L, N1-P, N2-L…, płyty przy koszu liczone do osi kosza (miejsce na rynnę koszową odejmij ręcznie – program o tym ostrzega).",
-  "Ściany szczytowe hali wielonawowej z kilkoma trójkątami (piła), osobna ściana szczytowa krótszej nawy i ściana podłużna w uskoku – w rozkroju, zestawieniu, rzucie (kalenice i kosze), PDF i widoku 3D.",
-  "Obróbki: nowa pozycja 24 „obróbka koszowa / rynna koszowa”; kalenice, okapy i wiatrownice liczone dla każdej nawy, także w widoku 3D obróbek.",
-  "Bramy: sąsiednie pola pod wspólnym nadprożem, rozdzielone słupkami, które nie sięgają posadzki, to jedna brama (np. 3 bramy po 9000 mm zamiast 9 wąskich).",
-  "Gdy w osi nad bramą nie ma słupa (rama na podciągu), płyty ścienne kończą się na ościeżnicach bramy, a słupy na rzucie i w 3D stoją tam, gdzie w modelu – bez ostrzeżenia „brama przechodzi przez oś słupa”.",
-  "Starsze hale i zapisane projekty liczą się bez zmian."
+  "PDF – rzut przyziemia bez nakładających się opisów (zestawienie „do druku” i pełne). Program sprawdza, czy opisy się mieszczą: gdy długości i ilości płyt w przęsłach ściany nie zmieszczą się bez nachodzenia (np. kilka kolorów, wąskie przęsła, hala wielonawowa), na rzucie zostaje krótkie oznaczenie miejsca (ściana/przęsło, np. A/3 – jak w wykazie miejsc), a pełne dane są w tabeli „płyty ścian w przęsłach” na następnej stronie (z osiami każdego przęsła).",
+  "Opisy otworów, nazwy ścian, kolory ścian oraz opisy kalenic i koszy szukają wolnego miejsca na rzucie (kolejny rząd dalej od ściany, inne miejsce na linii). Długie opisy otworów z rysunku trafiają do legendy pod rzutem z numerem (1), (2)…, przy otworze zostaje rodzaj i szerokość. Legenda kolorów łamie się na kilka wierszy zamiast zmniejszać czcionkę.",
+  "Ściana uskoku hali wielonawowej (np. A2) opisana poziomo, jak ściana, do której należy.",
+  "Rozkrój, zestawienie i rysunki ścian bez zmian."
  ]
 }
