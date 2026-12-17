@@ -1,14 +1,16 @@
 {
- "version": "1.1.13",
+ "version": "1.1.14",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.13.exe",
- "sha256": "8e12d05d665fffc8d2698f09e02792e0d95ebb754bbb4e751671d1308a9c3ea1",
- "size": 3450063,
- "date": "2026-12-16",
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.14.exe",
+ "sha256": "35c092926631069f3aa228069f0d51466304d347bb9e92b13e5a51735d1a3e4e",
+ "size": 3488892,
+ "date": "2026-12-17",
  "notes": [
-  "Zestawienie: płyty posortowane według koloru RAL, a przy tym samym kolorze według szerokości płyty (dalej grubość i długość). Podział na ściany i połacie dachu bez zmian; numeracja S-01…, Z-01… idzie za nową kolejnością, a symbole na rysunkach zgadzają się z zestawieniem.",
-  "Połacie dachu oznaczone „połać L” i „połać P” zamiast 1 i 2 (symbole PL-…, PP-…). Patrząc na halę od strony ściany szczytowej B: połać L jest nad ścianą A (front), połać P nad ścianą C (tył). Stare projekty otwierają się z zachowanymi kolorami, typami płyt i długościami ręcznymi. Dach przybudówki: symbole PR-….",
-  "PDF: na rzucie przyziemia kolory płyt każdej ściany (opis przy ścianie, pasy w kolorze RAL, legenda kolorów ścian i dachu na dole arkusza); na rysunkach ścian i połaci przy każdej płycie wymiar i kolor, także gdy cała hala ma jeden kolor, a w tytule arkusza legenda kolorów.",
-  "Kolor rzędu (prawy przycisk na płycie): domyślnie ten sam rząd na wszystkich ścianach hali (A, B, C, D), dopasowany po wysokości od cokołu – także przy innym układzie 1000/1100; rzędy w trójkącie szczytu tylko na szczytach. Zostaje opcja „tylko ta ściana” i przywrócenie koloru rzędu na wszystkich ścianach naraz. Przybudówki bez zmian (mają własny cokół i okap)."
+  "Hale wielonawowe z modelu IFC: program rozpoznaje nawy (np. 3 nawy po 22 m), dach dwuspadowy każdej nawy z kalenicą i koszami między nawami oraz krótszą nawę (uskok). Połacie oznaczone N1-L, N1-P, N2-L…, płyty przy koszu liczone do osi kosza (miejsce na rynnę koszową odejmij ręcznie – program o tym ostrzega).",
+  "Ściany szczytowe hali wielonawowej z kilkoma trójkątami (piła), osobna ściana szczytowa krótszej nawy i ściana podłużna w uskoku – w rozkroju, zestawieniu, rzucie (kalenice i kosze), PDF i widoku 3D.",
+  "Obróbki: nowa pozycja 24 „obróbka koszowa / rynna koszowa”; kalenice, okapy i wiatrownice liczone dla każdej nawy, także w widoku 3D obróbek.",
+  "Bramy: sąsiednie pola pod wspólnym nadprożem, rozdzielone słupkami, które nie sięgają posadzki, to jedna brama (np. 3 bramy po 9000 mm zamiast 9 wąskich).",
+  "Gdy w osi nad bramą nie ma słupa (rama na podciągu), płyty ścienne kończą się na ościeżnicach bramy, a słupy na rzucie i w 3D stoją tam, gdzie w modelu – bez ostrzeżenia „brama przechodzi przez oś słupa”.",
+  "Starsze hale i zapisane projekty liczą się bez zmian."
  ]
 }
