@@ -1,18 +1,14 @@
 {
- "version": "1.1.17",
+ "version": "1.1.18",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.17.exe",
- "sha256": "1ef022830eded684e956c60baf98fcbaa83855c6bf39d9cefc9f4704dcce4924",
- "size": 3546949,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.18.exe",
+ "sha256": "79d847d1011641577521465683e5d2352c03a1b1659dab76aaecaf29359d2bda",
+ "size": 3590973,
  "date": "2026-12-17",
  "notes": [
-  "Odczyt rysunków: dach jednospadowy rozpoznawany z DWG i PDF (z rzędnych przekroju i elewacji – niski i wysoki bok przy osiach skrajnych – oraz z opisu). W rozkroju ściana wyższa (C) idzie do kalenicy, niższa kończy się na okapie; tak samo w rzucie, 3D i pliku IFC.",
-  "Odczyt rysunków: wysokości z opisu technicznego (np. „Wysokość do okapu: 5,09 m”). Świetlik kalenicowy nie jest już brany za kalenicę, a nieprawdopodobne rzędne (np. cokół +5,00 z „ściany fundamentowej”) są pomijane.",
-  "Odczyt rysunków: gdy rysunek podaje tylko jedną wysokość (okap albo kalenicę), druga jest liczona z kąta nachylenia dachu i szerokości hali.",
-  "Odczyt rysunków: osie według kółek osi – łańcuch wymiarów dopasowany do kółek, kierunek osi z ich ułożenia, bez mieszania osi cyfrowych i literowych; obce kółka (np. oznaczenia przekrojów) nie mylą osi.",
-  "Odczyt PDF: napisy odczytywane także z rysunków, w których czcionki nie mają mapy znaków (wcześniej takie napisy były puste albo nieczytelne).",
-  "Hale wielonawowe z nawami jednospadowymi: dach szedowy (shed) i hala mieszana (nawy dwuspadowe i jednospadowe). Rozkrój, ściana między nawami przy uskoku, widok 3D, obróbki i wymiary; nawy odczytywane z płatwi w IFC i z rzędnych przekroju.",
-  "PDF: nie przerywa się już błędem przy bardzo długich tabelach (np. wiele płyt zbiorczych albo długie opisy cięcia) – wiersze dzielone są między strony.",
-  "Rzut przyziemia (PDF i ekran): przy gęstych osiach (np. słupki przy bramach co 20–45 cm) kółka osi stoją w kolejnych rzędach z kreską do osi, a opisy bardzo krótkich wymiarów po drugiej stronie linii – nic na siebie nie nachodzi. Gdy przęseł jest bardzo dużo, oznaczenie przęsła pomijane jest tylko tam, gdzie nie ma miejsca (dane w tabeli obok rzutu i w podpowiedzi na ekranie)."
+  "Lico słupów z modelu IFC osobno dla każdej ściany (A, B, C, D, a przy uskoku A2/B2): program mierzy, jak daleko od osi leży zewnętrzna krawędź słupów (np. 100 mm przy HEB300 przesuniętych na zewnątrz), zamiast przyjmować jedną wartość z ustawień. Wymiary zewnętrzne, długości płyt ścian i dachu, obróbki, rzut i widok 3D liczą się od rzeczywistego lica. Poprawiony narożnik wewnętrzny przy uskoku (ściany nie zachodzą na siebie). Przełącznik w Ustawieniach: „Lico słupów z modelu IFC (osobno dla każdej ściany)”.",
+  "Rysunek 2D (rzut, ściany, połacie) i widok 3D można odłączyć do osobnego okna i przenieść na drugi monitor (przycisk „Odłącz okno” albo dwuklik na zakładce). Okno odświeża się na żywo, ma tryb pełnoekranowy (F11), pamięta położenie i monitor; gdy monitora brak, wraca na ekran główny. „Przyłącz z powrotem” przywraca zakładkę.",
+  "Druk dużych rysunków na 4 kartkach A3 (2 × 2, do sklejenia): rzut przyziemia, ściany i połacie powiększone do ok. A1, w tej samej skali na wszystkich arkuszach (skala podana na każdym, drukować w 100 %). Zakładka 12 mm z liniami cięcia i klejenia, znaczniki pasowania, numer arkusza z miniaturą całego rysunku, cięcie poza napisami. Opcja w oknie eksportu PDF i w Ustawieniach (domyślnie wyłączona); przy gęstych rysunkach program podpowiada 4 × A3.",
+  "Odczyt zestawów rysunków z Tekli: widoki skrócone, wymiary w centymetrach, rysunki elementów i rozwinięcia ścian."
  ]
 }
