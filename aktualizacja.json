@@ -1,14 +1,12 @@
 {
- "version": "1.1.19",
+ "version": "1.1.20",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.19.exe",
- "sha256": "9745fc7fe7123bc576de9693c85ea4cd90ebf2793eca9d42ba82be753a8a4a3c",
- "size": 3611068,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.20.exe",
+ "sha256": "cee95eb9dd60d94a8492d50f3b0541fc63e197edf15b1e3f6165ec979025d73d",
+ "size": 3617091,
  "date": "2026-12-18",
  "notes": [
-  "Kolor pasa płyt na całym obrysie hali (prawy przycisk na płycie → „Zmień kolor pasa – na całym obrysie hali”): także w halach wielonawowych – ściany A, B, C, D, ściany naw (A2, B2, przy uskoku, między nawami), szczyty z kilkoma trójkątami i ściany przybudówek. Pas dobierany po wysokości, nie po numerze rzędu: pas przy cokole → najniższy rząd każdej ściany; pas pod okapem → rząd pod okapem każdej ściany (także niższej, np. A2 albo przybudówki); inny pas → płyty na tej samej wysokości. Opcja „tylko ta ściana” zostaje. Kolor widać na rysunkach ścian, rzucie, w zestawieniu (osobne pozycje), PDF i 3D; stare projekty otwierają się bez zmian.",
-  "Oś a lico: wymiar zewnętrzny z rzutu (po licach / po płytach) nie trafia już do rozstawów osi ani do długości hali – program liczy z niego odsunięcie lica od osi skrajnych. Rozkrój sprawdza zgodność: osie + lica + 2 × płyta = wymiar po płytach; przy niezgodności ostrzeżenie „Oś / lico”. Model IFC: lico osobno dla każdej ściany, także w modelach bez osi i słupów (szerokość lico–lico, szczyty z lica ściany szczytowej); ⚠ gdy lico z rysunku różni się od lica z modelu.",
-  "Odczyt rysunków z Tekli: oznaczenia osi bez kółek (seria A, B, C… i 1, 2, 3…), szerokość w centymetrach potwierdzana drugim kierunkiem, liczby wymiarów i numery elementów nie są już brane za otwory.",
-  "Odczyt dachu z rysunków montażowych Tekli: rzędne w milimetrach („+8760”, „+/-0”) i kąt połaci narysowanych na ramie („KONSTRUKCJA W OSI …”) – rozpoznany dach dwu- albo jednospadowy, kąt oraz para rzędnych okap / kalenica (pośrednie rzędne, np. dolny pas, nie są brane za okap). Rama służy tylko wtedy, gdy nie ma elewacji ani przekroju z rzędnymi; to rzędne stali – program prosi o sprawdzenie z obudową. Na 102 halach porównanych z modelami IFC typ dachu zgodny w 38 zamiast 11, kąt w 36 zamiast 8, okap w 39 zamiast 21."
+  "Kolory RAL obróbek (krok 4 „Obróbki”): pole „Kolor obróbek (wszystkie)” z przyciskiem „Zastosuj do wszystkich” – jeden kolor dla wszystkich obróbek (puste = jak płyty), oraz „Ustaw kolor zaznaczonym…” – kolor tylko dla wybranych wierszy (zaznaczanie kilku wierszy z Ctrl / Shift). Kolejność: kolor wpisany przy obróbce > kolor zbiorczy > kolor płyt dachu / ścian. Kolor widać w tabeli, PDF obróbek, zestawieniu i 3D; zapisuje się w projekcie, stare projekty otwierają się bez zmian.",
+  "Dachy z rysunków montażowych Tekli: rzędne w milimetrach bez znaku („8760” w kolumnie pod znacznikiem „±0”, także na arkuszu obróconym i przy samym „0”) rozpoznawane po położeniu – co najmniej dwie zgodne rzędne w jednej skali. Widok 3D konstrukcji, aksonometria, schody i drabina nie są już brane za elewację ani rzut. Rzędne z samego arkusza rzutu / fundamentów nie są brane za okap. Na 225 halach porównanych z modelami IFC: typ dachu zgodny w 137 zamiast 113, okap w 103 zamiast 77, kalenica w 104 zamiast 76, kąt w 73 zamiast 66 – w żadnej hali okap ani kalenica nie są gorsze."
  ]
 }
