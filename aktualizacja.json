@@ -1,16 +1,16 @@
 {
- "version": "1.1.21",
+ "version": "1.1.22",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.21.exe",
- "sha256": "4cbdbeb5462dd73b478ed943e896b63c20b8ea964158c2633371bed25a000b41",
- "size": 3670487,
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.22.exe",
+ "sha256": "63e2d41309678a080e9936eb78fec18da6faf1b2a0bdbe7787dcf0828161ebaf",
+ "size": 3686397,
  "date": "2026-12-18",
  "notes": [
-  "Eksport zamówienia do Excela (.xlsx): przycisk „Eksportuj do Excela…” na stronie wyników i w menu – arkusze Płyty, Obróbki i Podsumowanie, gotowe do wysłania do dostawcy. Zapis w tle, bez blokowania okna.",
-  "„Co sprawdzić” po odczycie i rozkroju: lista ⚠ / ℹ – wartości domyślne, wyliczone i niepewne, oś a lico, otwory niepewne i wąskie, różnice IFC ↔ rysunek, pytania bez odpowiedzi, uwagi rozkroju. Przycisk na stronie wyników; kliknięcie wpisu przenosi do pola, otworu, rysunku, pytań albo płyty. Lista także w oknie wymiarów, a w PDF sekcja „Co sprawdzić” (gdy jest coś z ⚠).",
-  "Szybszy odczyt rysunków: kilka rysunków (DWG, DXF, PDF) czytanych jednocześnie – duże hale ok. 2,9 × szybciej (np. 2 min → ok. 35 s), wynik odczytu bez zmian (sprawdzone na 26 halach z projektów wykonawczych i 110 folderach montaży). Szybsze liczenie obróbek.",
-  "Szerokość krycia płyt ściennych na całym obwodzie hali: zmiana rzędów w trybie „✏ Edytuj wymiary” (kafelek wąska ↔ szeroka płyta, kolejność, dodanie / usunięcie rzędu, „Automatycznie”) od razu obejmuje wszystkie ściany obrysu – A, B, C, D, ściany naw (A2, B2, przy uskoku), szczyty i ściany przybudówek; od dołu te same rzędy, dopasowane do wysokości każdej ściany. Ściana nad dachem niższej nawy zostaje bez zmian. Odznacz „na całym obwodzie hali”, aby zmienić tylko wybraną ścianę. Stare projekty otwierają się bez zmian.",
-  "Fikcyjne usunięcie słupa: prawy przycisk na słupie (rysunek ściany albo rzut) → „Usuń słup (fikcyjnie)”. Słup i oś zostają na rzucie i w wymiarach, ale płyty ściany idą przez to miejsce bez styku – rozkrój, zestawienie, obróbki, PDF i Excel przeliczają się od razu; przy płycie dłuższej niż maksymalna – ostrzeżenie. Na rzucie i w 3D słup wyszarzony i przekreślony, „Przywróć słup” w tym samym menu, „Cofnij zmiany ręczne” też go przywraca. Słupów narożnych nie można usunąć. Działa także w halach wielonawowych i na ścianach szczytowych. Przy obróbkach program pyta: „Czy liczyć omegi w miejscach słupów usuniętych ręcznie? (N szt.)” – Tak / Nie (plansza pytań albo przełącznik przy poz. 17 w kroku Obróbki, odpowiedź w projekcie). Do czasu odpowiedzi omegi w tych miejscach nie są liczone, a w „Co sprawdzić” jest ⚠; wynik widać w uwagach poz. 17 w tabeli, PDF i Excelu.",
-  "Schematy narożników: w „Co sprawdzić” (miniatura, kliknięcie powiększa) i w PDF (sekcja „Narożniki”) rzut narożnika z góry w skali – osie, słup z profilem, płyty z grubością, lico słupa od osi, wysunięcie płyty za oś i długość skrajnej płyty, np. 5500 + 270 − 10 = 5760 (270 = lico słupa HEB300 150 + płyta 120). Jednakowe narożniki pokazane raz z „×n”. Długości płyt bez zmian (płyty na licu słupów z modelu IFC)."
+  "Zestawienie płyt: najpierw płyty MW (wełna mineralna) – kolejno kolor RAL, grubość, krycie, długość, z sumą każdego koloru (szt., m², mb), potem płyty PIR jak dotąd. Zmienia się tylko kolejność wierszy na ekranie, w PDF i w Excelu – symbole płyt (S-16, N1L-01…) zostają jak w 1.1.21.",
+  "„Excel – zamówienie płyt…” (przycisk na stronie wyników i w menu): arkusz do zamówienia wg wzoru – Poz., Grupa, Element, Grubość, Kolor RAL / strona, Krycie, Długość, Ilość; pod tabelą sumy sztuk dla każdej grupy i RAZEM. A4 poziomo, cała szerokość na jednej stronie, nagłówek powtarzany na każdej stronie, numer strony w stopce.",
+  "Kolumna grubości zawsze z rodzajem rdzenia: „120 PIR”, „120 MW” – w tabeli wyników, PDF i Excelu.",
+  "Płyty 1100 u góry ściany: rzędy dokładane automatycznie nad okapem (szczyt), dopełnienie ręcznego krycia i krycie przenoszone na cały obwód mają teraz domyślne krycie ściany (np. 1000), a nie zawsze szeroką płytę 1100. Szersze rzędy zostają tylko z ręcznej zmiany krycia albo z mieszania szerokości (ustawienia, krok 1 – wtedy ℹ w „Co sprawdzić”). Zapisane ręczne rzędy w projektach bez zmian.",
+  "Omegi przy słupach usuniętych ręcznie: pytanie Tak / Nie pojawia się od razu po usunięciu pierwszego słupa i przy wejściu do Obróbek; odpowiedź zapisuje się dla każdego słupa (nowy słup – pytanie wraca). Przy „Tak” omegi w tych miejscach widać także w widoku 3D obróbek.",
+  "Przycisk „Przywróć usunięte słupy (N)” – przywraca wszystkie słupy usunięte fikcyjnie (z potwierdzeniem); przez 30 s można to cofnąć przyciskiem na pasku stanu."
  ]
 }
