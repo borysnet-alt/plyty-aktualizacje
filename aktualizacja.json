@@ -1,14 +1,14 @@
 {
- "version": "1.1.18",
+ "version": "1.1.19",
  "min_version": "1.1.0",
- "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.18.exe",
- "sha256": "79d847d1011641577521465683e5d2352c03a1b1659dab76aaecaf29359d2bda",
- "size": 3590973,
- "date": "2026-12-17",
+ "url": "https://raw.githubusercontent.com/borysnet-alt/plyty-aktualizacje/main/latki/BOGMAT_PlytyRozkroj_Aktualizacja_1.1.19.exe",
+ "sha256": "9745fc7fe7123bc576de9693c85ea4cd90ebf2793eca9d42ba82be753a8a4a3c",
+ "size": 3611068,
+ "date": "2026-12-18",
  "notes": [
-  "Lico słupów z modelu IFC osobno dla każdej ściany (A, B, C, D, a przy uskoku A2/B2): program mierzy, jak daleko od osi leży zewnętrzna krawędź słupów (np. 100 mm przy HEB300 przesuniętych na zewnątrz), zamiast przyjmować jedną wartość z ustawień. Wymiary zewnętrzne, długości płyt ścian i dachu, obróbki, rzut i widok 3D liczą się od rzeczywistego lica. Poprawiony narożnik wewnętrzny przy uskoku (ściany nie zachodzą na siebie). Przełącznik w Ustawieniach: „Lico słupów z modelu IFC (osobno dla każdej ściany)”.",
-  "Rysunek 2D (rzut, ściany, połacie) i widok 3D można odłączyć do osobnego okna i przenieść na drugi monitor (przycisk „Odłącz okno” albo dwuklik na zakładce). Okno odświeża się na żywo, ma tryb pełnoekranowy (F11), pamięta położenie i monitor; gdy monitora brak, wraca na ekran główny. „Przyłącz z powrotem” przywraca zakładkę.",
-  "Druk dużych rysunków na 4 kartkach A3 (2 × 2, do sklejenia): rzut przyziemia, ściany i połacie powiększone do ok. A1, w tej samej skali na wszystkich arkuszach (skala podana na każdym, drukować w 100 %). Zakładka 12 mm z liniami cięcia i klejenia, znaczniki pasowania, numer arkusza z miniaturą całego rysunku, cięcie poza napisami. Opcja w oknie eksportu PDF i w Ustawieniach (domyślnie wyłączona); przy gęstych rysunkach program podpowiada 4 × A3.",
-  "Odczyt zestawów rysunków z Tekli: widoki skrócone, wymiary w centymetrach, rysunki elementów i rozwinięcia ścian."
+  "Kolor pasa płyt na całym obrysie hali (prawy przycisk na płycie → „Zmień kolor pasa – na całym obrysie hali”): także w halach wielonawowych – ściany A, B, C, D, ściany naw (A2, B2, przy uskoku, między nawami), szczyty z kilkoma trójkątami i ściany przybudówek. Pas dobierany po wysokości, nie po numerze rzędu: pas przy cokole → najniższy rząd każdej ściany; pas pod okapem → rząd pod okapem każdej ściany (także niższej, np. A2 albo przybudówki); inny pas → płyty na tej samej wysokości. Opcja „tylko ta ściana” zostaje. Kolor widać na rysunkach ścian, rzucie, w zestawieniu (osobne pozycje), PDF i 3D; stare projekty otwierają się bez zmian.",
+  "Oś a lico: wymiar zewnętrzny z rzutu (po licach / po płytach) nie trafia już do rozstawów osi ani do długości hali – program liczy z niego odsunięcie lica od osi skrajnych. Rozkrój sprawdza zgodność: osie + lica + 2 × płyta = wymiar po płytach; przy niezgodności ostrzeżenie „Oś / lico”. Model IFC: lico osobno dla każdej ściany, także w modelach bez osi i słupów (szerokość lico–lico, szczyty z lica ściany szczytowej); ⚠ gdy lico z rysunku różni się od lica z modelu.",
+  "Odczyt rysunków z Tekli: oznaczenia osi bez kółek (seria A, B, C… i 1, 2, 3…), szerokość w centymetrach potwierdzana drugim kierunkiem, liczby wymiarów i numery elementów nie są już brane za otwory.",
+  "Odczyt dachu z rysunków montażowych Tekli: rzędne w milimetrach („+8760”, „+/-0”) i kąt połaci narysowanych na ramie („KONSTRUKCJA W OSI …”) – rozpoznany dach dwu- albo jednospadowy, kąt oraz para rzędnych okap / kalenica (pośrednie rzędne, np. dolny pas, nie są brane za okap). Rama służy tylko wtedy, gdy nie ma elewacji ani przekroju z rzędnymi; to rzędne stali – program prosi o sprawdzenie z obudową. Na 102 halach porównanych z modelami IFC typ dachu zgodny w 38 zamiast 11, kąt w 36 zamiast 8, okap w 39 zamiast 21."
  ]
 }
